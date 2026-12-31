@@ -50,7 +50,7 @@ export function Report({ sections, tally, topic, pickTopic, pickSource, act, bus
   )
 
   return (
-    <article className="relative z-20 rounded-[4px] bg-paper px-5 py-6 shadow-[0_14px_36px_rgb(22_35_58/0.2)] sm:px-10 sm:py-9">
+    <article className="relative z-20 rounded-[4px] bg-paper px-5 py-6 shadow-[0_14px_36px_rgb(18_32_63/0.2)] sm:px-10 sm:py-9">
       <header className="flex flex-wrap items-start justify-between gap-4">
         <div>
           <h2 className="text-2xl leading-tight font-bold text-balance sm:text-3xl">{lang === 'en' ? 'Report to the Tin Lantern Fund' : 'Rapport au Tin Lantern Fund'}</h2>

@@ -6,11 +6,11 @@ import type { Step } from '@/lib/base'
 import type { Bench } from '@/lib/bench'
 import { TOOLS } from '@/lib/tally'
 import type { Topic } from '@/lib/types'
+import { Bike } from './bike'
 import { Evidence } from './evidence'
 import { Folder, type Sample } from './folder'
 import { Log } from './log'
 import { PaperDialog, Typed, type Opened } from './paper'
-import { Pegboard } from './pegboard'
 import { Questions } from './questions'
 import { Report } from './report'
 
@@ -52,13 +52,13 @@ export function Workspace({ bench, baseSteps, samples }: { bench: Bench; baseSte
 
   return (
     <main>
-      <div className="pegs border-b-[10px] border-ink">
-        <div className="wrap pt-5 pb-5">
-          <div className="mb-5 flex flex-wrap items-end justify-between gap-x-8 gap-y-3">
-            <h1 className="big rounded-md bg-board pr-3 text-5xl sm:text-6xl" aria-live="polite">{proven === TOOLS.length ? 'Every number has its proof' : `${proven} of ${TOOLS.length} numbers have proof`}</h1>
-            <button type="button" className="link rounded-md bg-board px-1 hover:bg-white" disabled={busy} onClick={() => act(openFolder, () => { close(); setTab('questions') })}>Start again</button>
+      <div className="pegs border-b-[14px] border-ink">
+        <div className="wrap grid gap-x-10 gap-y-4 pt-5 pb-5 md:pb-0 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.45fr)]">
+          <div className="flex flex-wrap items-end justify-between gap-x-8 gap-y-2 lg:flex-col lg:items-start lg:justify-start lg:pt-6">
+            <h1 className="big text-6xl sm:text-7xl lg:text-[clamp(5rem,8.6vw,8rem)]" aria-live="polite">{proven === TOOLS.length ? 'Every number has its proof' : `${proven} of ${TOOLS.length} numbers have proof`}</h1>
+            <button type="button" className="link" disabled={busy} onClick={() => act(openFolder, () => { close(); setTab('questions') })}>Start again</button>
           </div>
-          <Pegboard tally={tally} selected={topic} onPick={pickTopic} />
+          <Bike tally={tally} selected={topic} onPick={pickTopic} />
         </div>
       </div>
       <div className="wrap grid gap-8 pt-7 lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)] lg:items-start lg:gap-10">

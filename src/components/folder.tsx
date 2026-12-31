@@ -55,7 +55,7 @@ export function Folder({ files, samples, open, act, busy, said }: { files: ReadF
           </form>
         )}
       <p role="status" className={said ? 'rise mt-4 rounded-md bg-board p-3 font-semibold' : ''}>{said}</p>
-      {said && <button type="button" className="link lg:hidden" onClick={() => window.scrollTo({ top: 0 })}>See the board</button>}
+      {said && <button type="button" className="link lg:hidden" onClick={() => window.scrollTo({ top: 0 })}>See the bike</button>}
 
       {mine.length > 0 && (
         <ul className="mt-6 grid gap-2">

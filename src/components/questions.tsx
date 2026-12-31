@@ -30,7 +30,7 @@ export function Questions({ questions, first, files, open, act, busy }: { questi
       <h2 className="big text-5xl">{questions.length} question{questions.length === 1 ? '' : 's'} for Amara</h2>
       <p className="mt-2 text-lg">The files could not settle these, so the report leaves a gap. You are Amara: answer them.</p>
       <ul className="mt-5 grid gap-4">
-        {sorted.map((q) => <li key={q.id} className={`rounded-lg p-4 sm:p-5 ${q.topic === first ? 'bg-board' : 'bg-white/65'}`}><One q={q} files={files} open={open} act={act} busy={busy} /></li>)}
+        {sorted.map((q) => <li key={q.id} className={`rounded-lg p-4 sm:p-5 ${q.topic === first ? 'bg-board' : 'bg-white'}`}><One q={q} files={files} open={open} act={act} busy={busy} /></li>)}
       </ul>
     </div>
   )
@@ -58,7 +58,7 @@ function One({ q, files, open, act, busy }: { q: Question; files: ReadFile[]; op
                     const f = file(p.file), o = { file: f, lit: p.lines, crossed: [] }
                     return (
                       <button key={p.file} type="button" className="block w-full text-left" onClick={() => open(o)}>
-                        {f.image && c.parts.length === 1 && <span className="mb-1.5 block max-h-52 overflow-hidden rounded-[3px]"><Picture file={f} lit={p.lines} sizes="300px" /></span>}
+                        {f.image && c.parts.length === 1 && <span className="mb-1.5 block max-h-52 overflow-hidden rounded-[3px]"><Picture file={f} lit={p.lines} sizes="300px" alt="" /></span>}
                         <span className="font-semibold underline underline-offset-4">{f.title}</span>
                       </button>
                     )

@@ -1,12 +1,12 @@
 import { useEffect, useRef } from 'react'
 
-const PULL = 90, DRAG = 2.6, MOST = 26 // how fast it swings back, how soon it settles, the widest angle in degrees
+const PULL = 90, DRAG = 2.6, MOST = 16 // how fast it swings back, how soon it settles, the widest angle in degrees
 
-/** Hanging tools swing when the pointer or a finger brushes past, then settle. Each `.sway` is a small pendulum. */
+/** Hanging tags swing when the pointer or a finger brushes past, then settle. Each `.sway` is a small pendulum. */
 export function useSway<T extends HTMLElement>() {
   const board = useRef<T>(null)
   useEffect(() => {
-    // The whole yellow board listens, so a swipe may start beside a tool.
+    // The whole yellow board listens, so a swipe may start beside a tag.
     const el = board.current?.closest<HTMLElement>('.pegs')
     if (!el) return
     const still = window.matchMedia('(prefers-reduced-motion: reduce)')
@@ -21,7 +21,7 @@ export function useSway<T extends HTMLElement>() {
         s.angle += s.speed * dt
         if (Math.abs(s.angle) > MOST) { s.angle = Math.sign(s.angle) * MOST; s.speed *= -0.3 }
         const resting = Math.abs(s.angle) < 0.05 && Math.abs(s.speed) < 0.5
-        tool.setAttribute('transform', `rotate(${resting ? 0 : s.angle.toFixed(2)} 40 -4)`)
+        ;(tool as HTMLElement).style.rotate = resting ? '' : `${s.angle.toFixed(2)}deg`
         if (resting || !tool.isConnected) swings.delete(tool)
       }
       frame = swings.size ? requestAnimationFrame(step) : 0
@@ -33,7 +33,7 @@ export function useSway<T extends HTMLElement>() {
       const dx = e.clientX - from.x
       if (!dx) return
       for (const tool of el.querySelectorAll('.sway')) {
-        const box = tool.closest('svg')!.getBoundingClientRect()
+        const box = tool.getBoundingClientRect()
         // A fast swipe can jump over a tool between two events, so look at the whole path.
         const passed = Math.max(from.x, e.clientX) > box.left && Math.min(from.x, e.clientX) < box.right
         const depth = (e.clientY - box.top) / box.height

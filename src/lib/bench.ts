@@ -16,6 +16,9 @@ let base: ReturnType<typeof readBase> | undefined
 /** The starting folder never changes while the server runs, so it is built once. */
 export const theBase = () => (base ??= readBase())
 
+/** The numbers before anybody has answered a question. */
+export const startingBench = () => ({ tally: tallyFiles(theBase().files, {}) })
+
 export async function currentBench(): Promise<{ id: string; decisions: Decisions } | null> {
   const id = (await cookies()).get(COOKIE)?.value
   if (!id || !/^[0-9a-f-]{36}$/.test(id)) return null
