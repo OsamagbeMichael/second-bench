@@ -1,0 +1,235 @@
+{
+ "sonnet:c2e2c74cd3786bc9a556ec8109a698800911d2004a0d1882df2fac40f8c9c030": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Gave bike 233 to a dad at the shelter on Nov 29",
+    "kind": "handover",
+    "date": "2026-11-29",
+    "who": null,
+    "ref": "233",
+    "amount": null,
+    "category": "a dad at the shelter",
+    "ready": null,
+    "topic": null,
+    "nature": null
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:b6a2a0d38ce20f1756696ecc20ab624da59a89106f4ad600c6b950259894dae7": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Probably around 25 kids came through, I did not count.",
+    "kind": "statement",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": 25,
+    "category": null,
+    "ready": null,
+    "topic": "teens",
+    "nature": "estimate"
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:69aed5d03e18a1bb4d9550a1fba623e772da85c0d81d61e053533c08ee2bee11": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Bike 251 is up on the stand, still waiting for a derailleur.",
+    "kind": "repair",
+    "date": null,
+    "who": null,
+    "ref": "251",
+    "amount": null,
+    "category": null,
+    "ready": false,
+    "topic": null,
+    "nature": null
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:294321728bd7f16216b1de45f45d6b50b1d58d5e019f1594dbc3e118370def9f": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "We hope to fix 80 bikes by the spring",
+    "kind": "statement",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": 80,
+    "category": null,
+    "ready": null,
+    "topic": "repaired",
+    "nature": "plan"
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:ac1ff886b836cdd57595925d296e9b61405e0842bcde5ecf1fa5de1816bb0438": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Ten of them got their certificate last night",
+    "kind": "statement",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": 10,
+    "category": null,
+    "ready": null,
+    "topic": "finished",
+    "nature": "part"
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:b198e5ac4234282b220966b288937470a79b3da96cdc86e5eb4fdacdce80461f": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Neuf jeunes ont terminé le cours",
+    "kind": "statement",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": 9,
+    "category": null,
+    "ready": null,
+    "topic": "finished",
+    "nature": "result"
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:95cef6a7d80044947833f45aee38c26346967f07f49026cac50566801f18ec04": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "The compressor broke on Oct 13 so we pumped every tire by hand.",
+    "kind": "event",
+    "date": "2026-10-13",
+    "who": null,
+    "ref": null,
+    "amount": null,
+    "category": "problem",
+    "ready": null,
+    "topic": null,
+    "nature": null
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:78137f2d6e0f67250e8bcbad49868f34f73be269fb5a7bd316cba3a827b5026c": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Une participante a appris à régler un dérailleur et l’a montré aux autres.",
+    "kind": "event",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": null,
+    "category": "progress",
+    "ready": null,
+    "topic": null,
+    "nature": null
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:b783f00738b2bb837fb19468dafaae079e2797435845b88f68fd3b0264605dea": {
+  "facts": [],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:e62d62dd90eaaf13f16d6de264b5b34e780462d96d778ad881d01ca948341603": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Two more bikes left on Friday, not in the log yet.",
+    "kind": "statement",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": 2,
+    "category": null,
+    "ready": null,
+    "topic": "given",
+    "nature": "part"
+   }
+  ],
+  "people": [],
+  "orders": []
+ },
+ "sonnet:bcd207ee1753849b69004d0a665af3fb04f1728a11d0e335f1f37673d34f2edc": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "Bike 252 done on Nov 30, new chain, Kai R. did it.",
+    "kind": "repair",
+    "date": "2026-11-30",
+    "who": "Kai R.",
+    "ref": "252",
+    "amount": null,
+    "category": null,
+    "ready": true,
+    "topic": null,
+    "nature": null
+   }
+  ],
+  "people": [
+   {
+    "name": "Kai R.",
+    "role": "young person"
+   }
+  ],
+  "orders": []
+ },
+ "sonnet:e14feb9dff83f5931165008331b19c60f8acdb687378f97f2544d3361e1791e1": {
+  "facts": [],
+  "people": [],
+  "orders": [
+   1
+  ]
+ },
+ "sonnet:4dbf68c7136dba193f93a7853bb48b76a409074b447a38c7da41240af1850873": {
+  "facts": [],
+  "people": [],
+  "orders": [
+   1
+  ]
+ },
+ "sonnet:556999c238df8d9d5d54a2e095581fbb1de0ba8830732e31f08c7ad3c8e03d33": {
+  "facts": [
+   {
+    "line": 1,
+    "quote": "We might be able to have 12 of them finish if the roof holds",
+    "kind": "statement",
+    "date": null,
+    "who": null,
+    "ref": null,
+    "amount": 12,
+    "category": null,
+    "ready": null,
+    "topic": "finished",
+    "nature": "estimate"
+   }
+  ],
+  "people": [],
+  "orders": []
+ }
+}

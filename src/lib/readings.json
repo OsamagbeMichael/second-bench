@@ -1,0 +1,234 @@
+{
+ "handover-log": {
+  "lines": [
+   "Sept 19 | 201 | family",
+   "\" | 202 | family",
+   "\" | 203 | family",
+   "\" | 204 | family",
+   "\" | 206 | family",
+   "Oct 3 | 205 | family",
+   "\" | 207 | family",
+   "\" | 208 | family",
+   "\" | 210 | family",
+   "\" | 212 | family",
+   "Oct 10 | 209 | shelter",
+   "\" | 211 | shelter",
+   "\" | 213 | shelter",
+   "\" | 215 | shelter",
+   "Oct 24 | 214 | family",
+   "\" | 217 | family",
+   "\" | 218 | family",
+   "\" | 219 | family",
+   "\" | 220 | family",
+   "Nov 7 | 221 | school",
+   "\" | 222 | school",
+   "\" | 223 | school",
+   "\" | 224 | school",
+   "Nov 14 | 225 | shelter",
+   "\" | 226 | shelter",
+   "\" | 228 | shelter",
+   "\" | 229 | shelter",
+   "Nov 26 | 230 | family",
+   "\" | 231 | family",
+   "\" | 234 | family",
+   "\" | 235 | family"
+  ],
+  "model": "sonnet",
+  "ms": 8086,
+  "at": "2026-12-30"
+ },
+ "sheet-september": {
+  "lines": [
+   "Aug 25 | Jordan P. | 200 | new brake cable | ✓",
+   "Sept 8 | Maya T. | 201 | flat + chain | ✓",
+   "\" | Théo B. | 202 | rear wheel true | ✓",
+   "\" | Amina H. | 203 | brakes | ✓",
+   "Sept 15 | Sam K. | 204 | tires x2 | ✓",
+   "\" | Sami K. | 205 | bottom bracket | ✓",
+   "\" | Lucas R. | 206 | gears | ✓",
+   "\" | maya T | 207 | seat post, brakes | ✓",
+   "Sept 22 | Chloé D. | 208 | chain | ✓",
+   "\" | Will N. | 209 | flat | ✓",
+   "\" | Jordan P. | 214 | needs crank arm | no",
+   "\" | Théo B | 210 | front brake | ✓",
+   "\" | Ines F. | 211 | headset | ✓",
+   "Sept 29 | Amina H. | 212 | cables | ✓",
+   "\" | Devon C. | 213 | wheel + tire | ✓",
+   "\" | Sam K. | 215 | pedals | ✓",
+   "\" | Lucas R. | 216 | full tune-up | ✓"
+  ],
+  "model": "sonnet",
+  "ms": 8193,
+  "at": "2026-12-30"
+ },
+ "sheet-november": {
+  "lines": [
+   "Nov 3 | Lucas R. | 233 | tube came, done | ✓",
+   "\" | Maya T. | 234 | chain | ✓",
+   "\" | Jordan P. | 235 | full tune-up | ✓",
+   "\" | Maya T. | 221 | gears again | ✓",
+   "\" | Ines F. | 236 | tires | ✓",
+   "Nov 24 | Will N. | 237 | rebuilt rear wheel | ✓",
+   "\" | Sami K. | 238 | brakes | ✓",
+   "\" | Noor A. | 239 | cables | ✓",
+   "\" | Devon C. | 240 | flat | ✓",
+   "\" | Amina H. | 241 | pedals + chain | ✓",
+   "\" | Priya S. | 242 | gears | ✓",
+   "Nov 28 | Mateo G. | 243 | front hub | ✓",
+   "\" | Théo B. | 244 | brakes | ✓",
+   "\" | Devon C. | 238 | brakes (me too) | ✓",
+   "\" | Sam K. | 245 | flat x2 | ✓",
+   "\" | Chloé D. | 246 | full tune-up | ✓"
+  ],
+  "model": "sonnet",
+  "ms": 8360,
+  "at": "2026-12-30"
+ },
+ "sheet-october": {
+  "lines": [
+   "Oct 6 | Jordan P. | 214 | crank arm is in! | ✓",
+   "\" | Priya S. | 217 | flat | ✓",
+   "\" | Noor A. | 218 | brakes | ✓",
+   "\" | Chloé D. | 219 | chain + cassette | ✓",
+   "\" | Will N. | 209 | checked again | ✓",
+   "Oct 13 | Sami K. | 220 | rear hub | ✓",
+   "\" | Maya T. | 221 | gears | ✓",
+   "\" | Mateo G. | 222 | flat | ✓",
+   "\" | Ines F. | 223 | brake pads | ✓",
+   "\" | Devon C. | 224 | spokes | ✓",
+   "Oct 20 | THEO B. | 225 | saddle + chain | ✓",
+   "\" | Amina H. | 226 | tires | ✓",
+   "\" | Priya S. | 227 | cables | ✓",
+   "\" | Lucas R. | 233 | no 26 in. tube | no",
+   "\" | Noor A. | 228 | front wheel | ✓",
+   "Oct 27 | Mateo G. | 229 | brakes | ✓",
+   "\" | Sam K. | 230 | gears | ✓",
+   "\" | Chloe D. | 231 | headset | ✓",
+   "\" | Will N. | 232 | bottom bracket | ✓"
+  ],
+  "model": "sonnet",
+  "ms": 9707,
+  "at": "2026-12-30"
+ },
+ "whiteboard": {
+  "lines": [
+   "REPAIR NIGHT",
+   "BIKES GIVEN AWAY | 34 !!",
+   "SPRING GOAL: 80",
+   "bring back the 15 mm wrench"
+  ],
+  "model": "sonnet",
+  "ms": 7143,
+  "at": "2026-12-30"
+ },
+ "receipt-parts": {
+  "lines": [
+   "SPOKE & COG WHOLESALE",
+   "Receipt no. 40718",
+   "Date 2026-09-10",
+   "Chains, 8-speed x20 | 379.80",
+   "Brake cable sets x30 | 267.00",
+   "Tubes 26 in. x40 | 239.60",
+   "Tires 26x1.75 x10 | 250.20",
+   "Subtotal | 1,136.60",
+   "HST 13% | 147.76",
+   "TOTAL CAD | 1,284.36"
+  ],
+  "model": "sonnet",
+  "ms": 7216,
+  "at": "2026-12-30"
+ },
+ "volunteer-hours": {
+  "lines": [
+   "Gord Fenn | 12 | 14 | 9",
+   "Lise Aubry | 8 | 8 | 6",
+   "Pat Oduya | 6.5 | 9 | 4",
+   "Dana Whitlock | 10 | 12 | 9.5",
+   "Hugo Marchetti | 4 | 4 | 2",
+   "Ruth Zielke | 6 | 5.5 | 3",
+   "Kofi Barnes | 8 | 6 | 6",
+   "Jean-Marc Pilon | 5 | 7 | 4",
+   "Tess Varga | 3 | 4.5 | 2",
+   "Bilal Rahimi | 2 | 6 | 4",
+   "Nadia Cross | 4 | - | 5",
+   "Owen Tait | 2.5 | 3 | 2",
+   "TOTAL 208"
+  ],
+  "model": "sonnet",
+  "ms": 7629,
+  "at": "2026-12-30"
+ },
+ "receipt-photo": {
+  "lines": [
+   "SPOKE & COG WHOLESALE",
+   "Receipt no. 40718",
+   "Date 2026-09-10",
+   "Chains, 8-speed x20 | 379.80",
+   "Brake cable sets x30 | 267.00",
+   "Tubes 26 in. x40 | 239.60",
+   "Tires 26x1.75 x10 | 250.20",
+   "Subtotal | 1,136.60",
+   "HST 13% | 147.76",
+   "TOTAL CAD | 1,284.36"
+  ],
+  "model": "sonnet",
+  "ms": 6183,
+  "at": "2026-12-30"
+ },
+ "receipt-snacks": {
+  "lines": [
+   "MAPLE LOOP GROCERY",
+   "Receipt no. 0093",
+   "Date NOV 24 2026",
+   "Apples 3 lb x12 | 71.88",
+   "Granola bars x18 | 89.82",
+   "Bread + cheese | 106.74",
+   "TOTAL CAD | 268.44"
+  ],
+  "model": "sonnet",
+  "ms": 6839,
+  "at": "2026-12-30"
+ },
+ "receipt-tools": {
+  "lines": [
+   "FERN STREET TOOLS",
+   "Receipt no. A-2291",
+   "Date 14/09/2026",
+   "Repair stand | 329.00",
+   "Truing stand | 189.29",
+   "Hex key sets x5 | 50.00",
+   "Subtotal | 568.29",
+   "HST 13% | 73.88",
+   "TOTAL CAD | 642.17"
+  ],
+  "model": "sonnet",
+  "ms": 7867,
+  "at": "2026-12-30"
+ },
+ "receipt-tickets": {
+  "lines": [
+   "TRANSIT TICKET OFFICE",
+   "Receipt no. 77015",
+   "Date 2026-10-05",
+   "Youth fares x140 | 315.00",
+   "TOTAL CAD | 315.00"
+  ],
+  "model": "sonnet",
+  "ms": 7581,
+  "at": "2026-12-30"
+ },
+ "receipt-helmets": {
+  "lines": [
+   "SPOKE & COG WHOLESALE",
+   "Receipt no. 31162",
+   "Date 2025-10-14",
+   "Helmets, youth x15 | 441.37",
+   "Subtotal | 441.37",
+   "HST 13% | 57.38",
+   "TOTAL CAD | 498.75"
+  ],
+  "model": "sonnet",
+  "ms": 7265,
+  "at": "2026-12-30"
+ }
+}

@@ -1,0 +1,15 @@
+.env
+.DS_Store
+node_modules/
+.next/
+*.tsbuildinfo
+next-env.d.ts
+.vercel
+video/
+# Private notes: prices, plans and lessons stay on this Mac.
+PRODUCT.md
+LESSON.md
+DEPLOY.md
+HOW-IT-FITS.md
+# Made by the Next.js dev server for coding tools. Not part of the demo.
+AGENTS.md

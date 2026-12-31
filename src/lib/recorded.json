@@ -1,0 +1,2470 @@
+{
+ "6f9f89308b1fc618cb74cd55233135331d89b359f0aafbd895b51a3fcef4a23a": {
+  "answer": {
+   "facts": [
+    {
+     "line": 3,
+     "quote": "Grant: $6,000 for the after-school repair course",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 6000,
+     "category": null,
+     "ready": null,
+     "topic": "grant",
+     "nature": "result"
+    },
+    {
+     "line": 7,
+     "quote": "Repair 60 donated bikes",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 60,
+     "category": null,
+     "ready": null,
+     "topic": "repaired",
+     "nature": "goal"
+    },
+    {
+     "line": 8,
+     "quote": "Give 40 bikes away",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 40,
+     "category": null,
+     "ready": null,
+     "topic": "given",
+     "nature": "goal"
+    },
+    {
+     "line": 9,
+     "quote": "Welcome 15 young people",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 15,
+     "category": null,
+     "ready": null,
+     "topic": "teens",
+     "nature": "goal"
+    },
+    {
+     "line": 10,
+     "quote": "Have 12 of them finish the course",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 12,
+     "category": null,
+     "ready": null,
+     "topic": "finished",
+     "nature": "goal"
+    }
+   ],
+   "people": [
+    {
+     "name": "Amara",
+     "role": "staff"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 8884,
+  "at": "2026-12-30"
+ },
+ "07b1361fd714cb2328a0a83be54be32e3332ada9c1332db02db1bc3dbcfbc4c7": {
+  "answer": {
+   "facts": [
+    {
+     "line": 2,
+     "quote": "BIKES GIVEN AWAY | 34 !!",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 34,
+     "category": null,
+     "ready": null,
+     "topic": "given",
+     "nature": "result"
+    },
+    {
+     "line": 3,
+     "quote": "SPRING GOAL: 80",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 80,
+     "category": null,
+     "ready": null,
+     "topic": "given",
+     "nature": "goal"
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 5733,
+  "at": "2026-12-30"
+ },
+ "e97249e819eb95544d0289222ff37a1c2e48586e2359970bad6b7d32f50122cd": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Nov 3 | Lucas R. | 233 | tube came, done | ✓",
+     "kind": "repair",
+     "date": "2026-11-03",
+     "who": "Lucas R.",
+     "ref": "233",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "\" | Maya T. | 234 | chain | ✓",
+     "kind": "repair",
+     "date": "2026-11-03",
+     "who": "Maya T.",
+     "ref": "234",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "\" | Jordan P. | 235 | full tune-up | ✓",
+     "kind": "repair",
+     "date": "2026-11-03",
+     "who": "Jordan P.",
+     "ref": "235",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "\" | Maya T. | 221 | gears again | ✓",
+     "kind": "repair",
+     "date": "2026-11-03",
+     "who": "Maya T.",
+     "ref": "221",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "\" | Ines F. | 236 | tires | ✓",
+     "kind": "repair",
+     "date": "2026-11-03",
+     "who": "Ines F.",
+     "ref": "236",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "Nov 24 | Will N. | 237 | rebuilt rear wheel | ✓",
+     "kind": "repair",
+     "date": "2026-11-24",
+     "who": "Will N.",
+     "ref": "237",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "\" | Sami K. | 238 | brakes | ✓",
+     "kind": "repair",
+     "date": "2026-11-24",
+     "who": "Sami K.",
+     "ref": "238",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "\" | Noor A. | 239 | cables | ✓",
+     "kind": "repair",
+     "date": "2026-11-24",
+     "who": "Noor A.",
+     "ref": "239",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "\" | Devon C. | 240 | flat | ✓",
+     "kind": "repair",
+     "date": "2026-11-24",
+     "who": "Devon C.",
+     "ref": "240",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "\" | Amina H. | 241 | pedals + chain | ✓",
+     "kind": "repair",
+     "date": "2026-11-24",
+     "who": "Amina H.",
+     "ref": "241",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 11,
+     "quote": "\" | Priya S. | 242 | gears | ✓",
+     "kind": "repair",
+     "date": "2026-11-24",
+     "who": "Priya S.",
+     "ref": "242",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "Nov 28 | Mateo G. | 243 | front hub | ✓",
+     "kind": "repair",
+     "date": "2026-11-28",
+     "who": "Mateo G.",
+     "ref": "243",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 13,
+     "quote": "\" | Théo B. | 244 | brakes | ✓",
+     "kind": "repair",
+     "date": "2026-11-28",
+     "who": "Théo B.",
+     "ref": "244",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 14,
+     "quote": "\" | Devon C. | 238 | brakes (me too) | ✓",
+     "kind": "repair",
+     "date": "2026-11-28",
+     "who": "Devon C.",
+     "ref": "238",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 15,
+     "quote": "\" | Sam K. | 245 | flat x2 | ✓",
+     "kind": "repair",
+     "date": "2026-11-28",
+     "who": "Sam K.",
+     "ref": "245",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 16,
+     "quote": "\" | Chloé D. | 246 | full tune-up | ✓",
+     "kind": "repair",
+     "date": "2026-11-28",
+     "who": "Chloé D.",
+     "ref": "246",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [
+    {
+     "name": "Lucas R.",
+     "role": "young person"
+    },
+    {
+     "name": "Maya T.",
+     "role": "young person"
+    },
+    {
+     "name": "Jordan P.",
+     "role": "young person"
+    },
+    {
+     "name": "Ines F.",
+     "role": "young person"
+    },
+    {
+     "name": "Will N.",
+     "role": "young person"
+    },
+    {
+     "name": "Sami K.",
+     "role": "young person"
+    },
+    {
+     "name": "Noor A.",
+     "role": "young person"
+    },
+    {
+     "name": "Devon C.",
+     "role": "young person"
+    },
+    {
+     "name": "Amina H.",
+     "role": "young person"
+    },
+    {
+     "name": "Priya S.",
+     "role": "young person"
+    },
+    {
+     "name": "Mateo G.",
+     "role": "young person"
+    },
+    {
+     "name": "Théo B.",
+     "role": "young person"
+    },
+    {
+     "name": "Sam K.",
+     "role": "young person"
+    },
+    {
+     "name": "Chloé D.",
+     "role": "young person"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 14902,
+  "at": "2026-12-30"
+ },
+ "2f858f9337afc5cbdf57839a774ff6a223c3e56ff58f4992cef4259319bfcf58": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Aug 25 | Jordan P. | 200 | new brake cable | ✓",
+     "kind": "repair",
+     "date": "2026-08-25",
+     "who": "Jordan P.",
+     "ref": "200",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "Sept 8 | Maya T. | 201 | flat + chain | ✓",
+     "kind": "repair",
+     "date": "2026-09-08",
+     "who": "Maya T.",
+     "ref": "201",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "\" | Théo B. | 202 | rear wheel true | ✓",
+     "kind": "repair",
+     "date": "2026-09-08",
+     "who": "Théo B.",
+     "ref": "202",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "\" | Amina H. | 203 | brakes | ✓",
+     "kind": "repair",
+     "date": "2026-09-08",
+     "who": "Amina H.",
+     "ref": "203",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "Sept 15 | Sam K. | 204 | tires x2 | ✓",
+     "kind": "repair",
+     "date": "2026-09-15",
+     "who": "Sam K.",
+     "ref": "204",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "\" | Sami K. | 205 | bottom bracket | ✓",
+     "kind": "repair",
+     "date": "2026-09-15",
+     "who": "Sami K.",
+     "ref": "205",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "\" | Lucas R. | 206 | gears | ✓",
+     "kind": "repair",
+     "date": "2026-09-15",
+     "who": "Lucas R.",
+     "ref": "206",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "\" | maya T | 207 | seat post, brakes | ✓",
+     "kind": "repair",
+     "date": "2026-09-15",
+     "who": "maya T",
+     "ref": "207",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "Sept 22 | Chloé D. | 208 | chain | ✓",
+     "kind": "repair",
+     "date": "2026-09-22",
+     "who": "Chloé D.",
+     "ref": "208",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "\" | Will N. | 209 | flat | ✓",
+     "kind": "repair",
+     "date": "2026-09-22",
+     "who": "Will N.",
+     "ref": "209",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 11,
+     "quote": "\" | Jordan P. | 214 | needs crank arm | no",
+     "kind": "repair",
+     "date": "2026-09-22",
+     "who": "Jordan P.",
+     "ref": "214",
+     "amount": null,
+     "category": null,
+     "ready": false,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "\" | Théo B | 210 | front brake | ✓",
+     "kind": "repair",
+     "date": "2026-09-22",
+     "who": "Théo B",
+     "ref": "210",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 13,
+     "quote": "\" | Ines F. | 211 | headset | ✓",
+     "kind": "repair",
+     "date": "2026-09-22",
+     "who": "Ines F.",
+     "ref": "211",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 14,
+     "quote": "Sept 29 | Amina H. | 212 | cables | ✓",
+     "kind": "repair",
+     "date": "2026-09-29",
+     "who": "Amina H.",
+     "ref": "212",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 15,
+     "quote": "\" | Devon C. | 213 | wheel + tire | ✓",
+     "kind": "repair",
+     "date": "2026-09-29",
+     "who": "Devon C.",
+     "ref": "213",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 16,
+     "quote": "\" | Sam K. | 215 | pedals | ✓",
+     "kind": "repair",
+     "date": "2026-09-29",
+     "who": "Sam K.",
+     "ref": "215",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 17,
+     "quote": "\" | Lucas R. | 216 | full tune-up | ✓",
+     "kind": "repair",
+     "date": "2026-09-29",
+     "who": "Lucas R.",
+     "ref": "216",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [
+    {
+     "name": "Jordan P.",
+     "role": "young person"
+    },
+    {
+     "name": "Maya T.",
+     "role": "young person"
+    },
+    {
+     "name": "Théo B.",
+     "role": "young person"
+    },
+    {
+     "name": "Amina H.",
+     "role": "young person"
+    },
+    {
+     "name": "Sam K.",
+     "role": "young person"
+    },
+    {
+     "name": "Sami K.",
+     "role": "young person"
+    },
+    {
+     "name": "Lucas R.",
+     "role": "young person"
+    },
+    {
+     "name": "Chloé D.",
+     "role": "young person"
+    },
+    {
+     "name": "Will N.",
+     "role": "young person"
+    },
+    {
+     "name": "Ines F.",
+     "role": "young person"
+    },
+    {
+     "name": "Devon C.",
+     "role": "young person"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 14934,
+  "at": "2026-12-30"
+ },
+ "a9c9ea8536b8699d780f5968bd98d57b87223ed55a5f534abd0a31297624c6a6": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Sept 19 | 201 | family",
+     "kind": "handover",
+     "date": "2026-09-19",
+     "who": null,
+     "ref": "201",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "\" | 202 | family",
+     "kind": "handover",
+     "date": "2026-09-19",
+     "who": null,
+     "ref": "202",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "\" | 203 | family",
+     "kind": "handover",
+     "date": "2026-09-19",
+     "who": null,
+     "ref": "203",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "\" | 204 | family",
+     "kind": "handover",
+     "date": "2026-09-19",
+     "who": null,
+     "ref": "204",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "\" | 206 | family",
+     "kind": "handover",
+     "date": "2026-09-19",
+     "who": null,
+     "ref": "206",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "Oct 3 | 205 | family",
+     "kind": "handover",
+     "date": "2026-10-03",
+     "who": null,
+     "ref": "205",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "\" | 207 | family",
+     "kind": "handover",
+     "date": "2026-10-03",
+     "who": null,
+     "ref": "207",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "\" | 208 | family",
+     "kind": "handover",
+     "date": "2026-10-03",
+     "who": null,
+     "ref": "208",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "\" | 210 | family",
+     "kind": "handover",
+     "date": "2026-10-03",
+     "who": null,
+     "ref": "210",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "\" | 212 | family",
+     "kind": "handover",
+     "date": "2026-10-03",
+     "who": null,
+     "ref": "212",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 11,
+     "quote": "Oct 10 | 209 | shelter",
+     "kind": "handover",
+     "date": "2026-10-10",
+     "who": null,
+     "ref": "209",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "\" | 211 | shelter",
+     "kind": "handover",
+     "date": "2026-10-10",
+     "who": null,
+     "ref": "211",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 13,
+     "quote": "\" | 213 | shelter",
+     "kind": "handover",
+     "date": "2026-10-10",
+     "who": null,
+     "ref": "213",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 14,
+     "quote": "\" | 215 | shelter",
+     "kind": "handover",
+     "date": "2026-10-10",
+     "who": null,
+     "ref": "215",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 15,
+     "quote": "Oct 24 | 214 | family",
+     "kind": "handover",
+     "date": "2026-10-24",
+     "who": null,
+     "ref": "214",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 16,
+     "quote": "\" | 217 | family",
+     "kind": "handover",
+     "date": "2026-10-24",
+     "who": null,
+     "ref": "217",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 17,
+     "quote": "\" | 218 | family",
+     "kind": "handover",
+     "date": "2026-10-24",
+     "who": null,
+     "ref": "218",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 18,
+     "quote": "\" | 219 | family",
+     "kind": "handover",
+     "date": "2026-10-24",
+     "who": null,
+     "ref": "219",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 19,
+     "quote": "\" | 220 | family",
+     "kind": "handover",
+     "date": "2026-10-24",
+     "who": null,
+     "ref": "220",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 20,
+     "quote": "Nov 7 | 221 | school",
+     "kind": "handover",
+     "date": "2026-11-07",
+     "who": null,
+     "ref": "221",
+     "amount": null,
+     "category": "school",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 21,
+     "quote": "\" | 222 | school",
+     "kind": "handover",
+     "date": "2026-11-07",
+     "who": null,
+     "ref": "222",
+     "amount": null,
+     "category": "school",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 22,
+     "quote": "\" | 223 | school",
+     "kind": "handover",
+     "date": "2026-11-07",
+     "who": null,
+     "ref": "223",
+     "amount": null,
+     "category": "school",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 23,
+     "quote": "\" | 224 | school",
+     "kind": "handover",
+     "date": "2026-11-07",
+     "who": null,
+     "ref": "224",
+     "amount": null,
+     "category": "school",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 24,
+     "quote": "Nov 14 | 225 | shelter",
+     "kind": "handover",
+     "date": "2026-11-14",
+     "who": null,
+     "ref": "225",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 25,
+     "quote": "\" | 226 | shelter",
+     "kind": "handover",
+     "date": "2026-11-14",
+     "who": null,
+     "ref": "226",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 26,
+     "quote": "\" | 228 | shelter",
+     "kind": "handover",
+     "date": "2026-11-14",
+     "who": null,
+     "ref": "228",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 27,
+     "quote": "\" | 229 | shelter",
+     "kind": "handover",
+     "date": "2026-11-14",
+     "who": null,
+     "ref": "229",
+     "amount": null,
+     "category": "shelter",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 28,
+     "quote": "Nov 26 | 230 | family",
+     "kind": "handover",
+     "date": "2026-11-26",
+     "who": null,
+     "ref": "230",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 29,
+     "quote": "\" | 231 | family",
+     "kind": "handover",
+     "date": "2026-11-26",
+     "who": null,
+     "ref": "231",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 30,
+     "quote": "\" | 234 | family",
+     "kind": "handover",
+     "date": "2026-11-26",
+     "who": null,
+     "ref": "234",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 31,
+     "quote": "\" | 235 | family",
+     "kind": "handover",
+     "date": "2026-11-26",
+     "who": null,
+     "ref": "235",
+     "amount": null,
+     "category": "family",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 17949,
+  "at": "2026-12-30"
+ },
+ "82efe35a20a1ab859c1b3cca3e65e9bf37056b7a034dd399fb2711f5d437106d": {
+  "answer": {
+   "facts": [
+    {
+     "line": 10,
+     "quote": "TOTAL CAD | 1,284.36",
+     "kind": "expense",
+     "date": "2026-09-10",
+     "who": "SPOKE & COG WHOLESALE",
+     "ref": "40718",
+     "amount": 1284.36,
+     "category": "parts",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 4182,
+  "at": "2026-12-30"
+ },
+ "ad1227c494bc28efda78f92e7e0ef7884e86f977e7608dec60ecb0076b98beaa": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Oct 6 | Jordan P. | 214 | crank arm is in! | ✓",
+     "kind": "repair",
+     "date": "2026-10-06",
+     "who": "Jordan P.",
+     "ref": "214",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "\" | Priya S. | 217 | flat | ✓",
+     "kind": "repair",
+     "date": "2026-10-06",
+     "who": "Priya S.",
+     "ref": "217",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "\" | Noor A. | 218 | brakes | ✓",
+     "kind": "repair",
+     "date": "2026-10-06",
+     "who": "Noor A.",
+     "ref": "218",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "\" | Chloé D. | 219 | chain + cassette | ✓",
+     "kind": "repair",
+     "date": "2026-10-06",
+     "who": "Chloé D.",
+     "ref": "219",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "\" | Will N. | 209 | checked again | ✓",
+     "kind": "repair",
+     "date": "2026-10-06",
+     "who": "Will N.",
+     "ref": "209",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "Oct 13 | Sami K. | 220 | rear hub | ✓",
+     "kind": "repair",
+     "date": "2026-10-13",
+     "who": "Sami K.",
+     "ref": "220",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "\" | Maya T. | 221 | gears | ✓",
+     "kind": "repair",
+     "date": "2026-10-13",
+     "who": "Maya T.",
+     "ref": "221",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "\" | Mateo G. | 222 | flat | ✓",
+     "kind": "repair",
+     "date": "2026-10-13",
+     "who": "Mateo G.",
+     "ref": "222",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "\" | Ines F. | 223 | brake pads | ✓",
+     "kind": "repair",
+     "date": "2026-10-13",
+     "who": "Ines F.",
+     "ref": "223",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "\" | Devon C. | 224 | spokes | ✓",
+     "kind": "repair",
+     "date": "2026-10-13",
+     "who": "Devon C.",
+     "ref": "224",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 11,
+     "quote": "Oct 20 | THEO B. | 225 | saddle + chain | ✓",
+     "kind": "repair",
+     "date": "2026-10-20",
+     "who": "THEO B.",
+     "ref": "225",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "\" | Amina H. | 226 | tires | ✓",
+     "kind": "repair",
+     "date": "2026-10-20",
+     "who": "Amina H.",
+     "ref": "226",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 13,
+     "quote": "\" | Priya S. | 227 | cables | ✓",
+     "kind": "repair",
+     "date": "2026-10-20",
+     "who": "Priya S.",
+     "ref": "227",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 14,
+     "quote": "\" | Lucas R. | 233 | no 26 in. tube | no",
+     "kind": "repair",
+     "date": "2026-10-20",
+     "who": "Lucas R.",
+     "ref": "233",
+     "amount": null,
+     "category": null,
+     "ready": false,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 15,
+     "quote": "\" | Noor A. | 228 | front wheel | ✓",
+     "kind": "repair",
+     "date": "2026-10-20",
+     "who": "Noor A.",
+     "ref": "228",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 16,
+     "quote": "Oct 27 | Mateo G. | 229 | brakes | ✓",
+     "kind": "repair",
+     "date": "2026-10-27",
+     "who": "Mateo G.",
+     "ref": "229",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 17,
+     "quote": "\" | Sam K. | 230 | gears | ✓",
+     "kind": "repair",
+     "date": "2026-10-27",
+     "who": "Sam K.",
+     "ref": "230",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 18,
+     "quote": "\" | Chloe D. | 231 | headset | ✓",
+     "kind": "repair",
+     "date": "2026-10-27",
+     "who": "Chloe D.",
+     "ref": "231",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 19,
+     "quote": "\" | Will N. | 232 | bottom bracket | ✓",
+     "kind": "repair",
+     "date": "2026-10-27",
+     "who": "Will N.",
+     "ref": "232",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [
+    {
+     "name": "Jordan P.",
+     "role": "young person"
+    },
+    {
+     "name": "Priya S.",
+     "role": "young person"
+    },
+    {
+     "name": "Noor A.",
+     "role": "young person"
+    },
+    {
+     "name": "Chloé D.",
+     "role": "young person"
+    },
+    {
+     "name": "Will N.",
+     "role": "young person"
+    },
+    {
+     "name": "Sami K.",
+     "role": "young person"
+    },
+    {
+     "name": "Maya T.",
+     "role": "young person"
+    },
+    {
+     "name": "Mateo G.",
+     "role": "young person"
+    },
+    {
+     "name": "Ines F.",
+     "role": "young person"
+    },
+    {
+     "name": "Devon C.",
+     "role": "young person"
+    },
+    {
+     "name": "THEO B.",
+     "role": "young person"
+    },
+    {
+     "name": "Amina H.",
+     "role": "young person"
+    },
+    {
+     "name": "Lucas R.",
+     "role": "young person"
+    },
+    {
+     "name": "Sam K.",
+     "role": "young person"
+    },
+    {
+     "name": "Chloe D.",
+     "role": "young person"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 19423,
+  "at": "2026-12-30"
+ },
+ "5904a8c4b1425bad4472ad09b1ed81d7aa0c483363f6fc7f259168f2dd8fd3e5": {
+  "answer": {
+   "facts": [
+    {
+     "line": 9,
+     "quote": "TOTAL CAD | 642.17",
+     "kind": "expense",
+     "date": "2026-09-14",
+     "who": "FERN STREET TOOLS",
+     "ref": "A-2291",
+     "amount": 642.17,
+     "category": "tools",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 4140,
+  "at": "2026-12-30"
+ },
+ "baab5c78763bd9788ab977c3f4f66d5029d7958d301d639b4a7c5aaba0e5d4d7": {
+  "answer": {
+   "facts": [
+    {
+     "line": 7,
+     "quote": "TOTAL CAD | 268.44",
+     "kind": "expense",
+     "date": "2026-11-24",
+     "who": "MAPLE LOOP GROCERY",
+     "ref": "0093",
+     "amount": 268.44,
+     "category": "food",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 3967,
+  "at": "2026-12-30"
+ },
+ "98ddb27b3837b409c9f22aef9fd03f5ea9276512ced6fa7929da16edf44b9172": {
+  "answer": {
+   "facts": [
+    {
+     "line": 5,
+     "quote": "TOTAL CAD | 315.00",
+     "kind": "expense",
+     "date": "2026-10-05",
+     "who": "Transit Ticket Office",
+     "ref": "77015",
+     "amount": 315,
+     "category": "travel",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 4306,
+  "at": "2026-12-30"
+ },
+ "4aa6195255fce3efe5756241873bfa47dac6092caabe544c59f6981d98574e46": {
+  "answer": {
+   "facts": [
+    {
+     "line": 7,
+     "quote": "TOTAL CAD | 498.75",
+     "kind": "expense",
+     "date": "2025-10-14",
+     "who": "SPOKE & COG WHOLESALE",
+     "ref": "31162",
+     "amount": 498.75,
+     "category": "safety",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 4714,
+  "at": "2026-12-30"
+ },
+ "4bf9c5b630b6f68287ea06e4eb1e5a5c02db1df5a4ba222dabde94084b87625d": {
+  "answer": {
+   "facts": [],
+   "people": [],
+   "orders": [
+    4
+   ]
+  },
+  "model": "sonnet",
+  "ms": 4192,
+  "at": "2026-12-30"
+ },
+ "95b37999fcb433e76838d9b5fc5d80d803db31c1ccb4ad09cfe411db250ac40c": {
+  "answer": {
+   "facts": [
+    {
+     "line": 4,
+     "quote": "He now fixes bikes for half our street.",
+     "kind": "event",
+     "date": null,
+     "who": "Sami",
+     "ref": null,
+     "amount": null,
+     "category": "progress",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [
+    {
+     "name": "Leila K.",
+     "role": "parent"
+    },
+    {
+     "name": "Sami",
+     "role": "young person"
+    },
+    {
+     "name": "Sam",
+     "role": "young person"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 5736,
+  "at": "2026-12-30"
+ },
+ "590481b610dad5d706d05d0d9c416b3f3b94bc1b49fd8d5b1a328476803bdfaa": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Nine of the teens got their certificate on November 28",
+     "kind": "statement",
+     "date": "2026-11-28",
+     "who": null,
+     "ref": null,
+     "amount": 9,
+     "category": null,
+     "ready": null,
+     "topic": "finished",
+     "nature": "result"
+    }
+   ],
+   "people": [
+    {
+     "name": "Lise",
+     "role": "staff"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 6021,
+  "at": "2026-12-30"
+ },
+ "951f7f5ef95f6e72001416601a40535d3665dab7d53bea41781c8d57b7029657": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Bike 247 was finished on Nov 28 too, Devon did the brakes.",
+     "kind": "repair",
+     "date": "2026-11-28",
+     "who": "Devon",
+     "ref": "247",
+     "amount": null,
+     "category": null,
+     "ready": true,
+     "topic": null,
+     "nature": null
+    }
+   ],
+   "people": [
+    {
+     "name": "Devon",
+     "role": "young person"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 4185,
+  "at": "2026-12-30"
+ },
+ "fde550d487ff2bc4123e0be028bff3003a30394bc2e5b59606757814689513bb": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "We repaired 52 bikes this fall",
+     "kind": "statement",
+     "date": null,
+     "who": "Gord",
+     "ref": null,
+     "amount": 52,
+     "category": null,
+     "ready": null,
+     "topic": "repaired",
+     "nature": "result"
+    }
+   ],
+   "people": [
+    {
+     "name": "Gord",
+     "role": "staff"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 4177,
+  "at": "2026-12-30"
+ },
+ "61ba781cce778f6d75604e3eaeb163c89b94d282f3351536b763be223748a1a6": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "Gord Fenn | 12 | 14 | 9",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Gord Fenn",
+     "ref": null,
+     "amount": 12,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 1,
+     "quote": "Gord Fenn | 12 | 14 | 9",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Gord Fenn",
+     "ref": null,
+     "amount": 14,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 1,
+     "quote": "Gord Fenn | 12 | 14 | 9",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Gord Fenn",
+     "ref": null,
+     "amount": 9,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "Lise Aubry | 8 | 8 | 6",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Lise Aubry",
+     "ref": null,
+     "amount": 8,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "Lise Aubry | 8 | 8 | 6",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Lise Aubry",
+     "ref": null,
+     "amount": 8,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 2,
+     "quote": "Lise Aubry | 8 | 8 | 6",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Lise Aubry",
+     "ref": null,
+     "amount": 6,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "Pat Oduya | 6.5 | 9 | 4",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Pat Oduya",
+     "ref": null,
+     "amount": 6.5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "Pat Oduya | 6.5 | 9 | 4",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Pat Oduya",
+     "ref": null,
+     "amount": 9,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "Pat Oduya | 6.5 | 9 | 4",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Pat Oduya",
+     "ref": null,
+     "amount": 4,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "Dana Whitlock | 10 | 12 | 9.5",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Dana Whitlock",
+     "ref": null,
+     "amount": 10,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "Dana Whitlock | 10 | 12 | 9.5",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Dana Whitlock",
+     "ref": null,
+     "amount": 12,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 4,
+     "quote": "Dana Whitlock | 10 | 12 | 9.5",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Dana Whitlock",
+     "ref": null,
+     "amount": 9.5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "Hugo Marchetti | 4 | 4 | 2",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Hugo Marchetti",
+     "ref": null,
+     "amount": 4,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "Hugo Marchetti | 4 | 4 | 2",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Hugo Marchetti",
+     "ref": null,
+     "amount": 4,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "Hugo Marchetti | 4 | 4 | 2",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Hugo Marchetti",
+     "ref": null,
+     "amount": 2,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "Ruth Zielke | 6 | 5.5 | 3",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Ruth Zielke",
+     "ref": null,
+     "amount": 6,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "Ruth Zielke | 6 | 5.5 | 3",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Ruth Zielke",
+     "ref": null,
+     "amount": 5.5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 6,
+     "quote": "Ruth Zielke | 6 | 5.5 | 3",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Ruth Zielke",
+     "ref": null,
+     "amount": 3,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "Kofi Barnes | 8 | 6 | 6",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Kofi Barnes",
+     "ref": null,
+     "amount": 8,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "Kofi Barnes | 8 | 6 | 6",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Kofi Barnes",
+     "ref": null,
+     "amount": 6,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 7,
+     "quote": "Kofi Barnes | 8 | 6 | 6",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Kofi Barnes",
+     "ref": null,
+     "amount": 6,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "Jean-Marc Pilon | 5 | 7 | 4",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Jean-Marc Pilon",
+     "ref": null,
+     "amount": 5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "Jean-Marc Pilon | 5 | 7 | 4",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Jean-Marc Pilon",
+     "ref": null,
+     "amount": 7,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "Jean-Marc Pilon | 5 | 7 | 4",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Jean-Marc Pilon",
+     "ref": null,
+     "amount": 4,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "Tess Varga | 3 | 4.5 | 2",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Tess Varga",
+     "ref": null,
+     "amount": 3,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "Tess Varga | 3 | 4.5 | 2",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Tess Varga",
+     "ref": null,
+     "amount": 4.5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "Tess Varga | 3 | 4.5 | 2",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Tess Varga",
+     "ref": null,
+     "amount": 2,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "Bilal Rahimi | 2 | 6 | 4",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Bilal Rahimi",
+     "ref": null,
+     "amount": 2,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "Bilal Rahimi | 2 | 6 | 4",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Bilal Rahimi",
+     "ref": null,
+     "amount": 6,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "Bilal Rahimi | 2 | 6 | 4",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Bilal Rahimi",
+     "ref": null,
+     "amount": 4,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 11,
+     "quote": "Nadia Cross | 4 | - | 5",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Nadia Cross",
+     "ref": null,
+     "amount": 4,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 11,
+     "quote": "Nadia Cross | 4 | - | 5",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Nadia Cross",
+     "ref": null,
+     "amount": 5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "Owen Tait | 2.5 | 3 | 2",
+     "kind": "hours",
+     "date": "2026-09",
+     "who": "Owen Tait",
+     "ref": null,
+     "amount": 2.5,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "Owen Tait | 2.5 | 3 | 2",
+     "kind": "hours",
+     "date": "2026-10",
+     "who": "Owen Tait",
+     "ref": null,
+     "amount": 3,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 12,
+     "quote": "Owen Tait | 2.5 | 3 | 2",
+     "kind": "hours",
+     "date": "2026-11",
+     "who": "Owen Tait",
+     "ref": null,
+     "amount": 2,
+     "category": null,
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 13,
+     "quote": "TOTAL 208",
+     "kind": "statement",
+     "date": null,
+     "who": null,
+     "ref": null,
+     "amount": 208,
+     "category": null,
+     "ready": null,
+     "topic": "hours",
+     "nature": "result"
+    }
+   ],
+   "people": [
+    {
+     "name": "Gord Fenn",
+     "role": "volunteer"
+    },
+    {
+     "name": "Lise Aubry",
+     "role": "volunteer"
+    },
+    {
+     "name": "Pat Oduya",
+     "role": "volunteer"
+    },
+    {
+     "name": "Dana Whitlock",
+     "role": "volunteer"
+    },
+    {
+     "name": "Hugo Marchetti",
+     "role": "volunteer"
+    },
+    {
+     "name": "Ruth Zielke",
+     "role": "volunteer"
+    },
+    {
+     "name": "Kofi Barnes",
+     "role": "volunteer"
+    },
+    {
+     "name": "Jean-Marc Pilon",
+     "role": "volunteer"
+    },
+    {
+     "name": "Tess Varga",
+     "role": "volunteer"
+    },
+    {
+     "name": "Bilal Rahimi",
+     "role": "volunteer"
+    },
+    {
+     "name": "Nadia Cross",
+     "role": "volunteer"
+    },
+    {
+     "name": "Owen Tait",
+     "role": "volunteer"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 21629,
+  "at": "2026-12-30"
+ },
+ "d8a14c1187c0df8c3ccc367f9b82a475b819cb932472addd2412929b75f139c2": {
+  "answer": {
+   "sentences": [
+    {
+     "en": "We repaired {repaired} bikes and had them ready to ride.",
+     "fr": "Nous avons réparé {repaired} vélos, prêts à rouler.",
+     "proof": []
+    },
+    {
+     "en": "We gave away {given} of the repaired bikes.",
+     "fr": "Nous avons donné {given} des vélos réparés.",
+     "proof": []
+    }
+   ]
+  },
+  "model": "sonnet",
+  "ms": 4902,
+  "at": "2026-12-30"
+ },
+ "97737c6451b2c48b8558fa1a62c91beab39bc9941e7c147ebd730bf0d11c8771": {
+  "answer": {
+   "sentences": [
+    {
+     "en": "{volunteers} different volunteers gave us {hours} hours all together.",
+     "fr": "{volunteers} bénévoles différents nous ont donné {hours} heures au total.",
+     "proof": []
+    }
+   ]
+  },
+  "model": "sonnet",
+  "ms": 5200,
+  "at": "2026-12-30"
+ },
+ "b50abb20b9a644e41a5be94871254d72feac5e8a0f47e53a3dfc477ddb12b244": {
+  "answer": {
+   "sentences": [
+    {
+     "en": "{teens} different young people came at least once.",
+     "fr": "{teens} jeunes différents sont venus au moins une fois.",
+     "proof": []
+    },
+    {
+     "en": "We held {sessions} repair nights.",
+     "fr": "Nous avons tenu {sessions} soirées de réparation.",
+     "proof": []
+    },
+    {
+     "en": "{finished} young people finished the course.",
+     "fr": "{finished} jeunes ont terminé le cours.",
+     "proof": []
+    }
+   ]
+  },
+  "model": "sonnet",
+  "ms": 5761,
+  "at": "2026-12-30"
+ },
+ "3770919c91d79c24f861a683438f88096dcf5f681f00d0e2b2bcbc56043c7eca": {
+  "answer": {
+   "sentences": [
+    {
+     "en": "We spent {spent}, with receipts, from the whole grant of {grant}.",
+     "fr": "Nous avons dépensé {spent}, reçus à l'appui, sur la subvention totale de {grant}.",
+     "proof": []
+    }
+   ]
+  },
+  "model": "sonnet",
+  "ms": 5172,
+  "at": "2026-12-30"
+ },
+ "9e20991a94fe1c36f7517745b4e15cb5b4f3247a0b280e784d1d2bd2002e77e1": {
+  "answer": {
+   "sentences": [
+    {
+     "en": "As of Oct 21, we had been short of 26-inch inner tubes for two weeks, and three bikes were waiting.",
+     "fr": "Au 21 octobre, nous manquions de chambres à air de 26 pouces depuis deux semaines, et trois vélos attendaient.",
+     "proof": [
+      "volunteer-chat:4"
+     ]
+    },
+    {
+     "en": "The roof leaked over the benches, so we had no sessions on Nov 10 or Nov 17.",
+     "fr": "Le toit coulait au-dessus des établis; nous n'avons donc tenu aucune séance les 10 et 17 novembre.",
+     "proof": [
+      "volunteer-chat:6"
+     ]
+    }
+   ]
+  },
+  "model": "sonnet",
+  "ms": 6495,
+  "at": "2026-12-30"
+ },
+ "ec9cad96d72874608d46ae0160014c00ffa1dd284e68c49a5d01b6af864fa620": {
+  "answer": {
+   "facts": [
+    {
+     "line": 1,
+     "quote": "214 needs a crank arm, don't let it out the door",
+     "kind": "repair",
+     "date": "2026-09-22",
+     "who": null,
+     "ref": "214",
+     "amount": null,
+     "category": null,
+     "ready": false,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 3,
+     "quote": "Everyone is on track to finish by Christmas! I ordered 14 certificates",
+     "kind": "statement",
+     "date": "2026-10-14",
+     "who": "Lise",
+     "ref": null,
+     "amount": 14,
+     "category": null,
+     "ready": null,
+     "topic": "finished",
+     "nature": "plan"
+    },
+    {
+     "line": 4,
+     "quote": "On manque de chambres à air de 26 pouces depuis deux semaines, trois vélos attendent",
+     "kind": "event",
+     "date": "2026-10-21",
+     "who": "Jean-Marc",
+     "ref": null,
+     "amount": null,
+     "category": "problem",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 5,
+     "quote": "I reckon we have fixed about 60 bikes this fall, no?",
+     "kind": "statement",
+     "date": "2026-10-27",
+     "who": "Tess",
+     "ref": null,
+     "amount": 60,
+     "category": null,
+     "ready": null,
+     "topic": "repaired",
+     "nature": "estimate"
+    },
+    {
+     "line": 6,
+     "quote": "Roof is leaking over the benches. No sessions Nov 10 or Nov 17.",
+     "kind": "event",
+     "date": "2026-11-09",
+     "who": "Reza",
+     "ref": null,
+     "amount": null,
+     "category": "problem",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 8,
+     "quote": "Will rebuilt a rear wheel on his own tonight. In September he couldn't patch a tube",
+     "kind": "event",
+     "date": "2026-11-24",
+     "who": "Will",
+     "ref": null,
+     "amount": null,
+     "category": "progress",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 9,
+     "quote": "Maya and Noor showed the two new kids how to set brakes, I never had to step in",
+     "kind": "event",
+     "date": "2026-11-25",
+     "who": "Maya and Noor",
+     "ref": null,
+     "amount": null,
+     "category": "progress",
+     "ready": null,
+     "topic": null,
+     "nature": null
+    },
+    {
+     "line": 10,
+     "quote": "3 more bikes went out the front door Saturday",
+     "kind": "statement",
+     "date": "2026-11-29",
+     "who": "Dana",
+     "ref": null,
+     "amount": 3,
+     "category": null,
+     "ready": null,
+     "topic": "given",
+     "nature": "part"
+    }
+   ],
+   "people": [
+    {
+     "name": "Gord",
+     "role": "staff"
+    },
+    {
+     "name": "Pat",
+     "role": "staff"
+    },
+    {
+     "name": "Lise",
+     "role": "staff"
+    },
+    {
+     "name": "Jean-Marc",
+     "role": "staff"
+    },
+    {
+     "name": "Tess",
+     "role": "staff"
+    },
+    {
+     "name": "Reza",
+     "role": "staff"
+    },
+    {
+     "name": "Dana",
+     "role": "staff"
+    },
+    {
+     "name": "Will",
+     "role": "young person"
+    },
+    {
+     "name": "Maya",
+     "role": "young person"
+    },
+    {
+     "name": "Noor",
+     "role": "young person"
+    }
+   ],
+   "orders": []
+  },
+  "model": "sonnet",
+  "ms": 13087,
+  "at": "2026-12-30"
+ },
+ "d3a2b0a2c492e6197a3c29930d250205ef1530800c44adadd97f3f04938fca13": {
+  "answer": {
+   "sentences": [
+    {
+     "en": "In September, one young person couldn't patch a tube, and in late November that young person rebuilt a rear wheel alone.",
+     "fr": "En septembre, une jeune personne ne savait pas réparer une crevaison, et à la fin de novembre, elle a remonté seule une roue arrière.",
+     "proof": [
+      "volunteer-chat:8"
+     ]
+    },
+    {
+     "en": "Two young people showed the two new kids how to set brakes, and a volunteer never had to step in.",
+     "fr": "Deux jeunes ont montré à deux nouveaux comment régler les freins, et un bénévole n'a jamais eu à intervenir.",
+     "proof": [
+      "volunteer-chat:9"
+     ]
+    },
+    {
+     "en": "A parent told us their son used to come straight home and close his door, and now he fixes bikes for half their street.",
+     "fr": "Un parent nous a dit que son fils rentrait directement à la maison et fermait sa porte, et qu'il répare maintenant les vélos de la moitié de leur rue.",
+     "proof": [
+      "parent-email:4"
+     ]
+    }
+   ]
+  },
+  "model": "sonnet",
+  "ms": 8074,
+  "at": "2026-12-30"
+ }
+}
