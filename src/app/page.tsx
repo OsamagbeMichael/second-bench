@@ -46,7 +46,10 @@ function Start() {
         <h1 className="sr-only">Half a bike, half a report</h1>
         <Title />
         <div className="poster-bike"><Bike tally={tally} /></div>
-        <div className="poster-words"><OpenButton /></div>
+        <div className="poster-words">
+          <p className="mb-2 text-lg leading-tight font-bold md:text-[max(1rem,1.5vw)]">An AI turns our paperwork into the funder report.</p>
+          <OpenButton />
+        </div>
         <p className="poster-line">This is a demo charity I created. The system is real. Try it.</p>
       </div>
       <section className="wrap grid gap-x-14 gap-y-8 py-14 lg:grid-cols-[minmax(0,1fr)_minmax(0,1.25fr)] lg:items-center lg:py-20">
